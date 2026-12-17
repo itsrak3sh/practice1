@@ -1,0 +1,6387 @@
+{
+  "source": "seed",
+  "generated_at": "2026-12-17T16:25:47.327636+00:00",
+  "organizations": [
+    {
+      "id": "python-software-foundation",
+      "name": "Python Software Foundation",
+      "github_org": "python",
+      "website_url": "https://www.python.org",
+      "irc_or_chat_url": "https://discuss.python.org",
+      "description": "Umbrella organization for CPython and core Python ecosystem libraries across web, tooling, and scientific computing.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "Python",
+        "C"
+      ],
+      "categories": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 7.5,
+      "recent_commits_14d": 96
+    },
+    {
+      "id": "blender-foundation",
+      "name": "Blender Foundation",
+      "github_org": "blender",
+      "website_url": "https://www.blender.org",
+      "irc_or_chat_url": "https://devtalk.blender.org",
+      "description": "Open-source 3D creation suite supporting modeling, simulation, rendering, compositing, and Python scripting.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "C++",
+        "Python",
+        "C"
+      ],
+      "categories": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 9.0,
+      "recent_commits_14d": 142
+    },
+    {
+      "id": "wikimedia-foundation",
+      "name": "Wikimedia Foundation",
+      "github_org": "wikimedia",
+      "website_url": "https://www.mediawiki.org",
+      "irc_or_chat_url": "https://www.mediawiki.org/wiki/Zulip",
+      "description": "Builds MediaWiki, Wikipedia developer tooling, mobile apps, and open knowledge infrastructure.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "TypeScript",
+        "Python",
+        "PHP"
+      ],
+      "categories": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 6.0,
+      "recent_commits_14d": 88
+    },
+    {
+      "id": "apache-software-foundation",
+      "name": "Apache Software Foundation",
+      "github_org": "apache",
+      "website_url": "https://www.apache.org",
+      "irc_or_chat_url": "https://community.apache.org",
+      "description": "Home to hundreds of open-source distributed systems, data engineering, cloud, and AI infrastructure projects.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "Java",
+        "Python",
+        "Go",
+        "Rust"
+      ],
+      "categories": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 11.5,
+      "recent_commits_14d": 180
+    },
+    {
+      "id": "sympy",
+      "name": "SymPy",
+      "github_org": "sympy",
+      "website_url": "https://www.sympy.org",
+      "irc_or_chat_url": "https://gitter.im/sympy/sympy",
+      "description": "Pure-Python symbolic mathematics library covering algebra, calculus, physics, and code generation.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "Python"
+      ],
+      "categories": [
+        "Science",
+        "Math"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 5.5,
+      "recent_commits_14d": 64
+    },
+    {
+      "id": "llvm",
+      "name": "LLVM Compiler Infrastructure",
+      "github_org": "llvm",
+      "website_url": "https://llvm.org",
+      "irc_or_chat_url": "https://discourse.llvm.org",
+      "description": "Modular compiler and toolchain technologies powering Clang, MLIR, lld, and WebAssembly targets.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "C++",
+        "Python"
+      ],
+      "categories": [
+        "Compilers",
+        "Systems"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 14.0,
+      "recent_commits_14d": 210
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "github_org": "postgres",
+      "website_url": "https://www.postgresql.org",
+      "irc_or_chat_url": "https://www.postgresql.org/list/",
+      "description": "Advanced open-source relational database with extensibility for vector search, analytics, and distributed workloads.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 16,
+      "returning_streak": 12,
+      "primary_languages": [
+        "C",
+        "Python",
+        "SQL"
+      ],
+      "categories": [
+        "Databases",
+        "Systems"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 12.0,
+      "recent_commits_14d": 76
+    },
+    {
+      "id": "numfocus",
+      "name": "NumFOCUS",
+      "github_org": "numfocus",
+      "website_url": "https://numfocus.org",
+      "irc_or_chat_url": "https://discourse.jupyter.org",
+      "description": "Umbrella for scientific computing projects including NumPy, SciPy, Pandas, Matplotlib, and Jupyter.",
+      "first_year": 2014,
+      "last_year": 2026,
+      "total_years": 13,
+      "returning_streak": 13,
+      "primary_languages": [
+        "Python",
+        "C++",
+        "TypeScript"
+      ],
+      "categories": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 6.5,
+      "recent_commits_14d": 115
+    },
+    {
+      "id": "cncf",
+      "name": "Cloud Native Computing Foundation (CNCF)",
+      "github_org": "cncf",
+      "website_url": "https://www.cncf.io",
+      "irc_or_chat_url": "https://slack.cncf.io",
+      "description": "Cloud-native ecosystem including Kubernetes, Prometheus, Envoy, OpenTelemetry, and WasmEdge.",
+      "first_year": 2017,
+      "last_year": 2026,
+      "total_years": 10,
+      "returning_streak": 10,
+      "primary_languages": [
+        "Go",
+        "Rust",
+        "TypeScript"
+      ],
+      "categories": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 8.0,
+      "recent_commits_14d": 195
+    },
+    {
+      "id": "godot-engine",
+      "name": "Godot Engine",
+      "github_org": "godotengine",
+      "website_url": "https://godotengine.org",
+      "irc_or_chat_url": "https://chat.godotengine.org",
+      "description": "Cross-platform 2D and 3D open-source game engine with GDScript, C++, C#, and WebAssembly export.",
+      "first_year": 2018,
+      "last_year": 2026,
+      "total_years": 9,
+      "returning_streak": 9,
+      "primary_languages": [
+        "C++",
+        "C#",
+        "Python"
+      ],
+      "categories": [
+        "Graphics",
+        "Media"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 10.0,
+      "recent_commits_14d": 128
+    },
+    {
+      "id": "zulip",
+      "name": "Zulip",
+      "github_org": "zulip",
+      "website_url": "https://zulip.com",
+      "irc_or_chat_url": "https://chat.zulip.org",
+      "description": "Modern open-source team chat built with Python/Django and TypeScript, famously welcoming to first-time GSoC contributors.",
+      "first_year": 2016,
+      "last_year": 2026,
+      "total_years": 11,
+      "returning_streak": 11,
+      "primary_languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "categories": [
+        "Web",
+        "Messaging"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 4.0,
+      "recent_commits_14d": 104
+    },
+    {
+      "id": "django-software-foundation",
+      "name": "Django Software Foundation",
+      "github_org": "django",
+      "website_url": "https://www.djangoproject.com",
+      "irc_or_chat_url": "https://forum.djangoproject.com",
+      "description": "High-level Python web framework encouraging rapid development and clean, pragmatic design.",
+      "first_year": 2010,
+      "last_year": 2026,
+      "total_years": 17,
+      "returning_streak": 17,
+      "primary_languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "categories": [
+        "Web",
+        "Security"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 8.5,
+      "recent_commits_14d": 58
+    },
+    {
+      "id": "rust-foundation",
+      "name": "Rust Project",
+      "github_org": "rust-lang",
+      "website_url": "https://www.rust-lang.org",
+      "irc_or_chat_url": "https://rust-lang.zulipchat.com",
+      "description": "Systems programming language empowering everyone to build reliable, memory-safe, and fast software.",
+      "first_year": 2022,
+      "last_year": 2026,
+      "total_years": 5,
+      "returning_streak": 5,
+      "primary_languages": [
+        "Rust"
+      ],
+      "categories": [
+        "Systems",
+        "Compilers",
+        "Security"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 7.0,
+      "recent_commits_14d": 168
+    },
+    {
+      "id": "owasp-foundation",
+      "name": "OWASP Foundation",
+      "github_org": "OWASP",
+      "website_url": "https://owasp.org",
+      "irc_or_chat_url": "https://owasp.org/slack/invite",
+      "description": "Open Web Application Security Project building security testing tools, Juice Shop, and defensive scanners.",
+      "first_year": 2012,
+      "last_year": 2026,
+      "total_years": 15,
+      "returning_streak": 15,
+      "primary_languages": [
+        "TypeScript",
+        "Python",
+        "Go"
+      ],
+      "categories": [
+        "Security",
+        "Web"
+      ],
+      "has_contributing_md": true,
+      "median_response_hours": 9.5,
+      "recent_commits_14d": 82
+    }
+  ],
+  "org_history": [
+    {
+      "org_id": "python-software-foundation",
+      "year": 2010,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2011,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2012,
+      "projects_accepted": 20,
+      "tech_tags": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2013,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2014,
+      "projects_accepted": 19,
+      "tech_tags": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2015,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2016,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2017,
+      "projects_accepted": 20,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2018,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2019,
+      "projects_accepted": 19,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2020,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2021,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2022,
+      "projects_accepted": 20,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2023,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2024,
+      "projects_accepted": 19,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2025,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "python-software-foundation",
+      "year": 2026,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "C",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "topics": [
+        "Languages",
+        "Web",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/python-software-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2010,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2011,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2012,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2013,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2014,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2015,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2016,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2017,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2018,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2019,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2020,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2021,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2022,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2023,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2024,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2025,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/blender-foundation"
+    },
+    {
+      "org_id": "blender-foundation",
+      "year": 2026,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++",
+        "Python",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media",
+        "Science"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/blender-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2010,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2011,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2012,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2013,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2014,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2015,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2016,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2017,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2018,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2019,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2020,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2021,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2022,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2023,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2024,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2025,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "wikimedia-foundation",
+      "year": 2026,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Media",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/wikimedia-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2010,
+      "projects_accepted": 22,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2011,
+      "projects_accepted": 24,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2012,
+      "projects_accepted": 26,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2013,
+      "projects_accepted": 23,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2014,
+      "projects_accepted": 25,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2015,
+      "projects_accepted": 22,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2016,
+      "projects_accepted": 24,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2017,
+      "projects_accepted": 26,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2018,
+      "projects_accepted": 23,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2019,
+      "projects_accepted": 25,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2020,
+      "projects_accepted": 22,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2021,
+      "projects_accepted": 24,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2022,
+      "projects_accepted": 26,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2023,
+      "projects_accepted": 23,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2024,
+      "projects_accepted": 25,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2025,
+      "projects_accepted": 22,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "apache-software-foundation",
+      "year": 2026,
+      "projects_accepted": 24,
+      "tech_tags": [
+        "Java",
+        "Go",
+        "Rust",
+        "Python",
+        "Cloud"
+      ],
+      "topics": [
+        "Cloud",
+        "Data",
+        "AI/ML"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/apache-software-foundation"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2010,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2011,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2012,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2013,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2014,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2015,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2016,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2017,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2018,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2019,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2020,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2021,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2022,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2023,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2024,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2025,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/sympy"
+    },
+    {
+      "org_id": "sympy",
+      "year": 2026,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/sympy"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2010,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2011,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2012,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2013,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2014,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2015,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2016,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2017,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2018,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2019,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2020,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2021,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2022,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2023,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2024,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2025,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/llvm"
+    },
+    {
+      "org_id": "llvm",
+      "year": 2026,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "C++",
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Compilers",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/llvm"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2010,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "C"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2011,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "C"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2012,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "C"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2013,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "C"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2015,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "C"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2016,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "C"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2017,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "C",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2018,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "C",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2019,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2020,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2021,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2022,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2023,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2024,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2025,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/postgresql"
+    },
+    {
+      "org_id": "postgresql",
+      "year": 2026,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "C",
+        "Rust",
+        "AI/ML"
+      ],
+      "topics": [
+        "Databases",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/postgresql"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2014,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2015,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2016,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2017,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2018,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2019,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2020,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2021,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2022,
+      "projects_accepted": 14,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2023,
+      "projects_accepted": 16,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2024,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2025,
+      "projects_accepted": 15,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/numfocus"
+    },
+    {
+      "org_id": "numfocus",
+      "year": 2026,
+      "projects_accepted": 17,
+      "tech_tags": [
+        "Python",
+        "AI/ML",
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Science",
+        "AI/ML",
+        "Data"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/numfocus"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2017,
+      "projects_accepted": 20,
+      "tech_tags": [
+        "Go",
+        "Cloud",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2018,
+      "projects_accepted": 22,
+      "tech_tags": [
+        "Go",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2019,
+      "projects_accepted": 19,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2020,
+      "projects_accepted": 21,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2021,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2022,
+      "projects_accepted": 20,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2023,
+      "projects_accepted": 22,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2024,
+      "projects_accepted": 19,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2025,
+      "projects_accepted": 21,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/cncf"
+    },
+    {
+      "org_id": "cncf",
+      "year": 2026,
+      "projects_accepted": 18,
+      "tech_tags": [
+        "Go",
+        "Rust",
+        "Cloud",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud",
+        "Security",
+        "Systems"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/cncf"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2018,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2019,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2020,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2021,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2022,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2023,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2024,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2025,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/godot-engine"
+    },
+    {
+      "org_id": "godot-engine",
+      "year": 2026,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "C++",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Graphics",
+        "Media"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/godot-engine"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2016,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2017,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2018,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2019,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2020,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2021,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2022,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2023,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2024,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2025,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/zulip"
+    },
+    {
+      "org_id": "zulip",
+      "year": 2026,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/zulip"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2010,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2010/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2011,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2011/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2012,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2013,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2014,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2015,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "Python",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2016,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2017,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2018,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2019,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2020,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2021,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2022,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2023,
+      "projects_accepted": 5,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2024,
+      "projects_accepted": 7,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2025,
+      "projects_accepted": 4,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "django-software-foundation",
+      "year": 2026,
+      "projects_accepted": 6,
+      "tech_tags": [
+        "Python",
+        "TypeScript",
+        "Web"
+      ],
+      "topics": [
+        "Web",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/django-software-foundation"
+    },
+    {
+      "org_id": "rust-foundation",
+      "year": 2022,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Systems",
+        "Compilers",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/rust-foundation"
+    },
+    {
+      "org_id": "rust-foundation",
+      "year": 2023,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Systems",
+        "Compilers",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/rust-foundation"
+    },
+    {
+      "org_id": "rust-foundation",
+      "year": 2024,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Systems",
+        "Compilers",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/rust-foundation"
+    },
+    {
+      "org_id": "rust-foundation",
+      "year": 2025,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Systems",
+        "Compilers",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/rust-foundation"
+    },
+    {
+      "org_id": "rust-foundation",
+      "year": 2026,
+      "projects_accepted": 8,
+      "tech_tags": [
+        "Rust",
+        "WebAssembly"
+      ],
+      "topics": [
+        "Systems",
+        "Compilers",
+        "Security"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/rust-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2012,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Security"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2012/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2013,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Security"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2013/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2014,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Security"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2014/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2015,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Security"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2015/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2016,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2016/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2017,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2017/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2018,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2018/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2019,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2019/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2020,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2020/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2021,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2021/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2022,
+      "projects_accepted": 11,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2022/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2023,
+      "projects_accepted": 13,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2023/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2024,
+      "projects_accepted": 10,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2024/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2025,
+      "projects_accepted": 12,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2025/organizations/owasp-foundation"
+    },
+    {
+      "org_id": "owasp-foundation",
+      "year": 2026,
+      "projects_accepted": 9,
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Security",
+        "AI/ML"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "archive_url": "https://summerofcode.withgoogle.com/archive/2026/organizations/owasp-foundation"
+    }
+  ],
+  "issues": [
+    {
+      "id": "sympy-27410",
+      "org_id": "sympy",
+      "org_name": "SymPy",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 5.5,
+      "repo_name": "sympy/sympy",
+      "issue_number": 27410,
+      "title": "Simplify nested exponential log identities in sympy/simplify/powsimp.py",
+      "url": "https://github.com/sympy/sympy/issues/27410",
+      "body_preview": "Reproduction:\n`simplify(exp(2*log(x)))` leaves unevaluated branch in sympy/simplify/powsimp.py. Happy to review a first PR with unit tests.",
+      "languages": [
+        "Python"
+      ],
+      "topics": [
+        "Science",
+        "Math"
+      ],
+      "labels": [],
+      "comment_count": 1,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 64,
+      "beginner_score": 100,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=64"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "sympy/simplify/powsimp.py"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 3d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 10,
+          "maxPoints": 10,
+          "met": true,
+          "reason": "Helpful label or welcoming copy"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "sympy/simplify/powsimp.py"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "test",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-14T16:20:00Z"
+    },
+    {
+      "id": "rust-foundation-13904",
+      "org_id": "rust-foundation",
+      "org_name": "Rust Project",
+      "org_total_years": 5,
+      "org_returning_streak": 5,
+      "org_median_response_hours": 7.0,
+      "repo_name": "rust-lang/rust-clippy",
+      "issue_number": 13904,
+      "title": "Improve diagnostic span for redundant_clone lint in clippy_lints/src/redundant_clone.rs",
+      "url": "https://github.com/rust-lang/rust-clippy/issues/13904",
+      "body_preview": "Check `check_redundant_clone()` inside clippy_lints/src/redundant_clone.rs. Great starter task for new contributors; mentor available on Zulip.",
+      "languages": [
+        "Rust"
+      ],
+      "topics": [
+        "Systems",
+        "Compilers"
+      ],
+      "labels": [
+        "good first issue"
+      ],
+      "comment_count": 1,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 168,
+      "beginner_score": 100,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=168"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "clippy_lints/src/redundant_clone.rs"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 3d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 10,
+          "maxPoints": 10,
+          "met": true,
+          "reason": "Helpful label or welcoming copy"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "clippy_lints/src/redundant_clone.rs"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-13T18:45:00Z"
+    },
+    {
+      "id": "wikimedia-foundation-19844",
+      "org_id": "wikimedia-foundation",
+      "org_name": "Wikimedia Foundation",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 6.0,
+      "repo_name": "wikimedia/mediawiki",
+      "issue_number": 19844,
+      "title": "Fix dark-mode contrast on Vector skin preferences dropdown",
+      "url": "https://github.com/wikimedia/mediawiki/issues/19844",
+      "body_preview": "See resources/src/mediawiki.skinning/interface.less \u2014 text color falls below WCAG AA contrast on dark surface.",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "topics": [
+        "Web"
+      ],
+      "labels": [
+        "help wanted"
+      ],
+      "comment_count": 1,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 88,
+      "beginner_score": 100,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=88"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "resources/src/mediawiki.skinning/interface.less"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 2d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 10,
+          "maxPoints": 10,
+          "met": true,
+          "reason": "Helpful label or welcoming copy"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "resources/src/mediawiki.skinning/interface.less"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "bug",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-14T20:10:00Z"
+    },
+    {
+      "id": "zulip-1482",
+      "org_id": "zulip",
+      "org_name": "Zulip",
+      "org_total_years": 11,
+      "org_returning_streak": 11,
+      "org_median_response_hours": 4.0,
+      "repo_name": "zulip/zulip-terminal",
+      "issue_number": 1482,
+      "title": "Support Home/End key navigation inside message stream search modal",
+      "url": "https://github.com/zulip/zulip-terminal/issues/1482",
+      "body_preview": "See zulipterminal/ui_tools/boxes.py and add keybinding test in tests/ui_tools/test_boxes.py.",
+      "languages": [
+        "Python"
+      ],
+      "topics": [
+        "Web",
+        "Messaging"
+      ],
+      "labels": [
+        "help wanted"
+      ],
+      "comment_count": 1,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 104,
+      "beginner_score": 100,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=104"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "zulipterminal/ui_tools/boxes.py, tests/ui_tools/test_boxes.py"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 5d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 10,
+          "maxPoints": 10,
+          "met": true,
+          "reason": "Helpful label or welcoming copy"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "zulipterminal/ui_tools/boxes.py",
+        "tests/ui_tools/test_boxes.py"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-11T22:00:00Z"
+    },
+    {
+      "id": "godot-engine-100321",
+      "org_id": "godot-engine",
+      "org_name": "Godot Engine",
+      "org_total_years": 9,
+      "org_returning_streak": 9,
+      "org_median_response_hours": 10.0,
+      "repo_name": "godotengine/godot",
+      "issue_number": 100321,
+      "title": "Add tooltip warning when TileSet atlas cell size is zero",
+      "url": "https://github.com/godotengine/godot/issues/100321",
+      "body_preview": "File: editor/plugins/tiles/tile_set_atlas_source_editor.cpp\nExpected behavior: show inline warning instead of silent no-op.",
+      "languages": [
+        "C++"
+      ],
+      "topics": [
+        "Graphics"
+      ],
+      "labels": [
+        "good first issue"
+      ],
+      "comment_count": 2,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 128,
+      "beginner_score": 100,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "2 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=128"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "editor/plugins/tiles/tile_set_atlas_source_editor.cpp"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 9d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 10,
+          "maxPoints": 10,
+          "met": true,
+          "reason": "Helpful label or welcoming copy"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "editor/plugins/tiles/tile_set_atlas_source_editor.cpp"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-08T15:00:00Z"
+    },
+    {
+      "id": "numfocus-30451",
+      "org_id": "numfocus",
+      "org_name": "NumFOCUS",
+      "org_total_years": 13,
+      "org_returning_streak": 13,
+      "org_median_response_hours": 6.5,
+      "repo_name": "scikit-learn/scikit-learn",
+      "issue_number": 30451,
+      "title": "Validate sample_weight shape consistently in sklearn/metrics/_classification.py",
+      "url": "https://github.com/scikit-learn/scikit-learn/issues/30451",
+      "body_preview": "Reproduction: pass 2D sample_weight to precision_score(). Welcome first-time contributors; see sklearn/metrics/_classification.py.",
+      "languages": [
+        "Python"
+      ],
+      "topics": [
+        "AI/ML",
+        "Science"
+      ],
+      "labels": [
+        "good first issue"
+      ],
+      "comment_count": 2,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 115,
+      "beginner_score": 100,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "2 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=115"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "sklearn/metrics/_classification.py"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 1d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 10,
+          "maxPoints": 10,
+          "met": true,
+          "reason": "Helpful label or welcoming copy"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "sklearn/metrics/_classification.py"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-16T04:15:00Z"
+    },
+    {
+      "id": "zulip-32841",
+      "org_id": "zulip",
+      "org_name": "Zulip",
+      "org_total_years": 11,
+      "org_returning_streak": 11,
+      "org_median_response_hours": 4.0,
+      "repo_name": "zulip/zulip",
+      "issue_number": 32841,
+      "title": "Add keyboard shortcut badge tooltip in compose box",
+      "url": "https://github.com/zulip/zulip/issues/32841",
+      "body_preview": "Steps to reproduce:\n1. Open web/src/compose_actions.ts\n2. Hover over the formatting toolbar button.\nExpected behavior: tooltip displays platform shortcut.",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "topics": [
+        "Web"
+      ],
+      "labels": [],
+      "comment_count": 0,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 104,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "0 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=104"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "web/src/compose_actions.ts"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 2d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "web/src/compose_actions.ts"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-15T09:00:00Z"
+    },
+    {
+      "id": "cncf-5219",
+      "org_id": "cncf",
+      "org_name": "Cloud Native Computing Foundation (CNCF)",
+      "org_total_years": 10,
+      "org_returning_streak": 10,
+      "org_median_response_hours": 8.0,
+      "repo_name": "opentelemetry/opentelemetry-js",
+      "issue_number": 5219,
+      "title": "Emit warning when sampler ratio falls outside [0, 1] in packages/opentelemetry-sdk-trace-base/src/sampler.ts",
+      "url": "https://github.com/open-telemetry/opentelemetry-js/issues/5219",
+      "body_preview": "File: packages/opentelemetry-sdk-trace-base/src/sampler.ts\nExpected behavior: clamp ratio and log a clear warning once.",
+      "languages": [
+        "TypeScript"
+      ],
+      "topics": [
+        "Cloud"
+      ],
+      "labels": [],
+      "comment_count": 0,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 195,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "0 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=195"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "packages/opentelemetry-sdk-trace-base/src/sampler.ts"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 1d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "packages/opentelemetry-sdk-trace-base/src/sampler.ts"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-16T11:30:00Z"
+    },
+    {
+      "id": "python-software-foundation-128190",
+      "org_id": "python-software-foundation",
+      "org_name": "Python Software Foundation",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 7.5,
+      "repo_name": "python/cpython",
+      "issue_number": 128190,
+      "title": "Clarify pathlib.Path.glob() symlink behavior in Doc/library/pathlib.rst",
+      "url": "https://github.com/python/cpython/issues/128190",
+      "body_preview": "Update Doc/library/pathlib.rst with an example showing follow_symlinks default behavior in Python 3.13+.",
+      "languages": [
+        "Python"
+      ],
+      "topics": [
+        "Languages"
+      ],
+      "labels": [
+        "docs"
+      ],
+      "comment_count": 0,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 96,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "0 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=96"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Doc/library/pathlib.rst"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 2d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "Doc/library/pathlib.rst"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-15T14:00:00Z"
+    },
+    {
+      "id": "owasp-foundation-2418",
+      "org_id": "owasp-foundation",
+      "org_name": "OWASP Foundation",
+      "org_total_years": 15,
+      "org_returning_streak": 15,
+      "org_median_response_hours": 9.5,
+      "repo_name": "juice-shop/juice-shop",
+      "issue_number": 2418,
+      "title": "Add unit test for coupon expiry edge case in test/server/couponSpec.ts",
+      "url": "https://github.com/juice-shop/juice-shop/issues/2418",
+      "body_preview": "Look at routes/coupon.ts and add boundary test in test/server/couponSpec.ts for UTC midnight rollover.",
+      "languages": [
+        "TypeScript"
+      ],
+      "topics": [
+        "Security",
+        "Web"
+      ],
+      "labels": [],
+      "comment_count": 0,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 82,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "0 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=82"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "routes/coupon.ts, test/server/couponSpec.ts"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 1d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "routes/coupon.ts",
+        "test/server/couponSpec.ts"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "test",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-16T07:25:00Z"
+    },
+    {
+      "id": "django-software-foundation-35982",
+      "org_id": "django-software-foundation",
+      "org_name": "Django Software Foundation",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 8.5,
+      "repo_name": "django/django",
+      "issue_number": 35982,
+      "title": "Fix typo in QuerySet.bulk_update() docstring in django/db/models/query.py",
+      "url": "https://github.com/django/django/issues/35982",
+      "body_preview": "Small spelling typo in django/db/models/query.py line 742 docstring.",
+      "languages": [
+        "Python"
+      ],
+      "topics": [
+        "Web"
+      ],
+      "labels": [],
+      "comment_count": 0,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 58,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "0 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=58"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "django/db/models/query.py"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 7d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "django/db/models/query.py"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "typo",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "postgresql-18421",
+      "org_id": "postgresql",
+      "org_name": "PostgreSQL",
+      "org_total_years": 16,
+      "org_returning_streak": 12,
+      "org_median_response_hours": 12.0,
+      "repo_name": "postgres/postgres",
+      "issue_number": 18421,
+      "title": "Document pg_stat_io reset behavior in doc/src/sgml/monitoring.sgml",
+      "url": "https://github.com/postgres/postgres/issues/18421",
+      "body_preview": "Clarify per-backend vs cluster counter behavior in doc/src/sgml/monitoring.sgml.",
+      "languages": [
+        "C",
+        "SQL"
+      ],
+      "topics": [
+        "Databases"
+      ],
+      "labels": [],
+      "comment_count": 0,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 76,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "0 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=76"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "doc/src/sgml/monitoring.sgml"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 11d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "doc/src/sgml/monitoring.sgml"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-06T09:30:00Z"
+    },
+    {
+      "id": "numfocus-60512",
+      "org_id": "numfocus",
+      "org_name": "NumFOCUS",
+      "org_total_years": 13,
+      "org_returning_streak": 13,
+      "org_median_response_hours": 6.5,
+      "repo_name": "pandas-dev/pandas",
+      "issue_number": 60512,
+      "title": "Add test coverage for DataFrame.to_json with nullable ArrowDtype",
+      "url": "https://github.com/pandas-dev/pandas/issues/60512",
+      "body_preview": "Add pytest cases in pandas/tests/io/json/test_pandas.py covering string[pyarrow] and int64[pyarrow].",
+      "languages": [
+        "Python"
+      ],
+      "topics": [
+        "Science",
+        "Data"
+      ],
+      "labels": [],
+      "comment_count": 1,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 115,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=115"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "pandas/tests/io/json/test_pandas.py"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 5d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "pandas/tests/io/json/test_pandas.py"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "test",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-12T10:15:00Z"
+    },
+    {
+      "id": "cncf-15620",
+      "org_id": "cncf",
+      "org_name": "Cloud Native Computing Foundation (CNCF)",
+      "org_total_years": 10,
+      "org_returning_streak": 10,
+      "org_median_response_hours": 8.0,
+      "repo_name": "prometheus/prometheus",
+      "issue_number": 15620,
+      "title": "Add flag validation error message for negative TSDB retention size",
+      "url": "https://github.com/prometheus/prometheus/issues/15620",
+      "body_preview": "Steps to reproduce: pass --storage.tsdb.retention.size=-1GB in cmd/prometheus/main.go. Expected behavior: fail fast with clear error.",
+      "languages": [
+        "Go"
+      ],
+      "topics": [
+        "Cloud",
+        "Systems"
+      ],
+      "labels": [],
+      "comment_count": 1,
+      "participant_count": 1,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 195,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=195"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "cmd/prometheus/main.go"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 1d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "cmd/prometheus/main.go"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "bug",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-15T19:00:00Z"
+    },
+    {
+      "id": "llvm-119820",
+      "org_id": "llvm",
+      "org_name": "LLVM Compiler Infrastructure",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 14.0,
+      "repo_name": "llvm/llvm-project",
+      "issue_number": 119820,
+      "title": "Add missing test case for VectorCombine shuffle mask in llvm/test/Transforms/VectorCombine/",
+      "url": "https://github.com/llvm/llvm-project/issues/119820",
+      "body_preview": "Add lit test under llvm/test/Transforms/VectorCombine/X86/shuffle.ll verifying cost model.",
+      "languages": [
+        "C++"
+      ],
+      "topics": [
+        "Compilers"
+      ],
+      "labels": [],
+      "comment_count": 1,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 210,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "1 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=210"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "llvm/test/Transforms/VectorCombine/X86/shuffle.ll"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 4d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "llvm/test/Transforms/VectorCombine/X86/shuffle.ll"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-13T11:10:00Z"
+    },
+    {
+      "id": "blender-foundation-131402",
+      "org_id": "blender-foundation",
+      "org_name": "Blender Foundation",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 9.0,
+      "repo_name": "blender/blender",
+      "issue_number": 131402,
+      "title": "Guard null pointer in Geometry Nodes curve tilt attribute reader",
+      "url": "https://github.com/blender/blender/issues/131402",
+      "body_preview": "Steps to reproduce:\n1. Open source/blender/nodes/geometry/nodes/node_geo_curve_tilt.cc\n2. Evaluate empty curve mesh.\nActual behavior: dereferences null span.",
+      "languages": [
+        "C++"
+      ],
+      "topics": [
+        "Graphics"
+      ],
+      "labels": [],
+      "comment_count": 2,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 142,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "2 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=142"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "source/blender/nodes/geometry/nodes/node_geo_curve_tilt.cc"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 6d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "source/blender/nodes/geometry/nodes/node_geo_curve_tilt.cc"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-11T08:40:00Z"
+    },
+    {
+      "id": "apache-software-foundation-44912",
+      "org_id": "apache-software-foundation",
+      "org_name": "Apache Software Foundation",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 11.5,
+      "repo_name": "apache/airflow",
+      "issue_number": 44912,
+      "title": "Expose retry_delay formatting helper in airflow/utils/helpers.py",
+      "url": "https://github.com/apache/airflow/issues/44912",
+      "body_preview": "Extract duration formatting inside airflow/utils/helpers.py and add pytest unit tests.",
+      "languages": [
+        "Python",
+        "Go"
+      ],
+      "topics": [
+        "Cloud",
+        "Data"
+      ],
+      "labels": [],
+      "comment_count": 2,
+      "participant_count": 2,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 180,
+      "beginner_score": 90,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 20,
+          "maxPoints": 20,
+          "met": true,
+          "reason": "2 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=180"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "airflow/utils/helpers.py"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 7d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "airflow/utils/helpers.py"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "test",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-09T17:50:00Z"
+    },
+    {
+      "id": "rust-foundation-14892",
+      "org_id": "rust-foundation",
+      "org_name": "Rust Project",
+      "org_total_years": 5,
+      "org_returning_streak": 5,
+      "org_median_response_hours": 7.0,
+      "repo_name": "rust-lang/cargo",
+      "issue_number": 14892,
+      "title": "Render cleaner hint when workspace.dependencies version is omitted",
+      "url": "https://github.com/rust-lang/cargo/issues/14892",
+      "body_preview": "Check src/cargo/util/toml/mod.rs where workspace inheritance validates dependency tables.",
+      "languages": [
+        "Rust"
+      ],
+      "topics": [
+        "Systems"
+      ],
+      "labels": [],
+      "comment_count": 3,
+      "participant_count": 3,
+      "is_assigned": false,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 168,
+      "beginner_score": 70,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 25,
+          "maxPoints": 25,
+          "met": true,
+          "reason": "No assignee and no competing open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 0,
+          "maxPoints": 20,
+          "met": false,
+          "reason": "3 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=168"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "src/cargo/util/toml/mod.rs"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 3d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "src/cargo/util/toml/mod.rs"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-14T13:00:00Z"
+    },
+    {
+      "id": "apache-software-foundation-11782",
+      "org_id": "apache-software-foundation",
+      "org_name": "Apache Software Foundation",
+      "org_total_years": 17,
+      "org_returning_streak": 17,
+      "org_median_response_hours": 11.5,
+      "repo_name": "apache/iceberg",
+      "issue_number": 11782,
+      "title": "Refactor partition spec builder for V3 table format",
+      "url": "https://github.com/apache/iceberg/issues/11782",
+      "body_preview": "Major architecture migration across core/src/main/java/org/apache/iceberg/PartitionSpec.java.",
+      "languages": [
+        "Java"
+      ],
+      "topics": [
+        "Data",
+        "Cloud"
+      ],
+      "labels": [],
+      "comment_count": 4,
+      "participant_count": 3,
+      "is_assigned": false,
+      "has_linked_pr": true,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 180,
+      "beginner_score": 45,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 0,
+          "maxPoints": 25,
+          "met": false,
+          "reason": "Assigned or already has a linked open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 0,
+          "maxPoints": 20,
+          "met": false,
+          "reason": "4 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=180"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "core/src/main/java/org/apache/iceberg/PartitionSpec.java"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "Updated 5d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "core/src/main/java/org/apache/iceberg/PartitionSpec.java"
+      ],
+      "estimated_scope": "medium",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-12-12T10:00:00Z"
+    },
+    {
+      "id": "cncf-129104",
+      "org_id": "cncf",
+      "org_name": "Cloud Native Computing Foundation (CNCF)",
+      "org_total_years": 10,
+      "org_returning_streak": 10,
+      "org_median_response_hours": 8.0,
+      "repo_name": "kubernetes/kubernetes",
+      "issue_number": 129104,
+      "title": "Overhaul scheduler framework plugin queue sorting benchmarks",
+      "url": "https://github.com/kubernetes/kubernetes/issues/129104",
+      "body_preview": "Long-running discussion on pkg/scheduler/framework/queue.go performance overhaul.",
+      "languages": [
+        "Go"
+      ],
+      "topics": [
+        "Cloud",
+        "Systems"
+      ],
+      "labels": [],
+      "comment_count": 7,
+      "participant_count": 5,
+      "is_assigned": true,
+      "has_linked_pr": false,
+      "has_contributing_md": true,
+      "repo_recent_commits_14d": 195,
+      "beginner_score": 30,
+      "score_breakdown": [
+        {
+          "key": "availability",
+          "label": "Unassigned & no linked PR",
+          "points": 0,
+          "maxPoints": 25,
+          "met": false,
+          "reason": "Assigned or already has a linked open PR"
+        },
+        {
+          "key": "competition",
+          "label": "Low comment competition (\u2264 2)",
+          "points": 0,
+          "maxPoints": 20,
+          "met": false,
+          "reason": "7 comment(s)"
+        },
+        {
+          "key": "repo_health",
+          "label": "CONTRIBUTING.md & active commits",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "CONTRIBUTING.md=True, commits_14d=195"
+        },
+        {
+          "key": "structured_hints",
+          "label": "Structured hints / file pointers",
+          "points": 15,
+          "maxPoints": 15,
+          "met": true,
+          "reason": "pkg/scheduler/framework/queue.go"
+        },
+        {
+          "key": "recency",
+          "label": "Updated within 30 days",
+          "points": 0,
+          "maxPoints": 15,
+          "met": false,
+          "reason": "Updated 42d ago"
+        },
+        {
+          "key": "helpful_bonus",
+          "label": "Helpful starter cues (bonus)",
+          "points": 0,
+          "maxPoints": 10,
+          "met": false,
+          "reason": "No static label"
+        }
+      ],
+      "has_structured_hints": true,
+      "mentioned_files": [
+        "pkg/scheduler/framework/queue.go"
+      ],
+      "estimated_scope": "micro",
+      "issue_type": "feature",
+      "issue_created_at": "2026-11-28T10:00:00Z",
+      "issue_updated_at": "2026-11-05T10:00:00Z"
+    }
+  ],
+  "trends_snapshot": [
+    {
+      "year": 2010,
+      "tech_tag": "AI/ML",
+      "org_count": 1,
+      "project_count": 8,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 20,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 25,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "Go",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "Python",
+      "org_count": 6,
+      "project_count": 72,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2010,
+      "tech_tag": "Web",
+      "org_count": 2,
+      "project_count": 14,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "AI/ML",
+      "org_count": 1,
+      "project_count": 10,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 29,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "Go",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "Python",
+      "org_count": 6,
+      "project_count": 84,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2011,
+      "tech_tag": "Web",
+      "org_count": 2,
+      "project_count": 18,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "AI/ML",
+      "org_count": 1,
+      "project_count": 12,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 28,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 33,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 26,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "Go",
+      "org_count": 2,
+      "project_count": 37,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 26,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "Python",
+      "org_count": 7,
+      "project_count": 107,
+      "growth_pct": 16.7
+    },
+    {
+      "year": 2012,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 11,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2012,
+      "tech_tag": "Web",
+      "org_count": 2,
+      "project_count": 22,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "AI/ML",
+      "org_count": 1,
+      "project_count": 9,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 22,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 27,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "Go",
+      "org_count": 2,
+      "project_count": 36,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "Python",
+      "org_count": 7,
+      "project_count": 91,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 13,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2013,
+      "tech_tag": "Web",
+      "org_count": 2,
+      "project_count": 16,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "AI/ML",
+      "org_count": 2,
+      "project_count": 29,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "C",
+      "org_count": 1,
+      "project_count": 19,
+      "growth_pct": -50.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 31,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "Go",
+      "org_count": 2,
+      "project_count": 35,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "Python",
+      "org_count": 8,
+      "project_count": 118,
+      "growth_pct": 14.3
+    },
+    {
+      "year": 2014,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 10,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2014,
+      "tech_tag": "Web",
+      "org_count": 2,
+      "project_count": 20,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "AI/ML",
+      "org_count": 2,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 24,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "Go",
+      "org_count": 2,
+      "project_count": 34,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "Python",
+      "org_count": 8,
+      "project_count": 99,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 12,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2015,
+      "tech_tag": "Web",
+      "org_count": 2,
+      "project_count": 14,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "AI/ML",
+      "org_count": 2,
+      "project_count": 27,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 29,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "Cloud",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "Go",
+      "org_count": 2,
+      "project_count": 33,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 118,
+      "growth_pct": 12.5
+    },
+    {
+      "year": 2016,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 9,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "TypeScript",
+      "org_count": 6,
+      "project_count": 70,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2016,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 26,
+      "growth_pct": 50.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 64,
+      "growth_pct": 150.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 27,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "C++",
+      "org_count": 2,
+      "project_count": 33,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 46,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 57,
+      "growth_pct": 50.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 26,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 131,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 11,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2017,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 97,
+      "growth_pct": 16.7
+    },
+    {
+      "year": 2017,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 32,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 59,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 21,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 36,
+      "growth_pct": 50.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 45,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 58,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 114,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 13,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 91,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2018,
+      "tech_tag": "WebAssembly",
+      "org_count": 5,
+      "project_count": 74,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 64,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 37,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 44,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 54,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 127,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Rust",
+      "org_count": 4,
+      "project_count": 66,
+      "growth_pct": 100.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 10,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 95,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 29,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2019,
+      "tech_tag": "WebAssembly",
+      "org_count": 5,
+      "project_count": 74,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 59,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 33,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 43,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 55,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 110,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Rust",
+      "org_count": 4,
+      "project_count": 64,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 12,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 89,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2020,
+      "tech_tag": "WebAssembly",
+      "org_count": 5,
+      "project_count": 69,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 59,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 39,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 42,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 51,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 118,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Rust",
+      "org_count": 4,
+      "project_count": 62,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 9,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 88,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 26,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2021,
+      "tech_tag": "WebAssembly",
+      "org_count": 5,
+      "project_count": 74,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 64,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 27,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 40,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 46,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 57,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 26,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 131,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Rust",
+      "org_count": 5,
+      "project_count": 80,
+      "growth_pct": 25.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 11,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 97,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 32,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2022,
+      "tech_tag": "WebAssembly",
+      "org_count": 6,
+      "project_count": 84,
+      "growth_pct": 20.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 59,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 21,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 36,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 45,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 58,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 114,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Rust",
+      "org_count": 5,
+      "project_count": 75,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 13,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 91,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2023,
+      "tech_tag": "WebAssembly",
+      "org_count": 6,
+      "project_count": 86,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 64,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 37,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 44,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 54,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 127,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Rust",
+      "org_count": 5,
+      "project_count": 75,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 10,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 95,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 29,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2024,
+      "tech_tag": "WebAssembly",
+      "org_count": 6,
+      "project_count": 83,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 59,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 33,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 43,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 55,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 22,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 110,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Rust",
+      "org_count": 5,
+      "project_count": 75,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 12,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 89,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 25,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2025,
+      "tech_tag": "WebAssembly",
+      "org_count": 6,
+      "project_count": 80,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "AI/ML",
+      "org_count": 5,
+      "project_count": 59,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "C",
+      "org_count": 2,
+      "project_count": 23,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "C++",
+      "org_count": 3,
+      "project_count": 39,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Cloud",
+      "org_count": 2,
+      "project_count": 42,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Go",
+      "org_count": 3,
+      "project_count": 51,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Java",
+      "org_count": 1,
+      "project_count": 24,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Python",
+      "org_count": 9,
+      "project_count": 118,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Rust",
+      "org_count": 5,
+      "project_count": 70,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Security",
+      "org_count": 1,
+      "project_count": 9,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "TypeScript",
+      "org_count": 7,
+      "project_count": 88,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "Web",
+      "org_count": 3,
+      "project_count": 26,
+      "growth_pct": 0.0
+    },
+    {
+      "year": 2026,
+      "tech_tag": "WebAssembly",
+      "org_count": 6,
+      "project_count": 82,
+      "growth_pct": 0.0
+    }
+  ]
+}
